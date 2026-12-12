@@ -468,25 +468,6 @@ body.editing [contenteditable="true"]{outline:2px dashed rgba(184,102,46,.6);out
 </section>
 
 <!-- =====================================================
-     08 — OBJECTIVES
-     ===================================================== -->
-<section class="slide c" data-sec="۱ · مقدمه" data-notes="۱ دقیقه. هفت هدف به ترتیب جریان اطلاعات در سامانه.">
-  <div class="body">
-    <div class="kick r">اهداف پروژه</div>
-    <h2 class="t r" style="--d:1">سامانه‌ای که بیمار را <span class="acc">بدون حسگر نیرو</span> می‌شناسد و با او تطبیق می‌یابد</h2>
-    <div class="g2 numr" style="gap:26px 44px;grid-template-columns:1fr 1fr">
-      <div class="card edge r" style="--d:2;padding:20px 30px"><span class="num">۱</span><p>برآورد گشتاور تعاملی با <b>رویتگر تکانه تعمیم‌یافته</b></p></div>
-      <div class="card edge r" style="--d:3;padding:20px 30px"><span class="num">۲</span><p><b>کالیبراسیون مدل ربات</b> با دسته خالی: شناسایی پارامتری + جبران باقیمانده RBF</p></div>
-      <div class="card edge r" style="--d:4;padding:20px 30px"><span class="num">۳</span><p>تخمین <b>سفتی و میرایی</b> مچ (با جمله‌های تزویج)، <b>خستگی</b> و <b>تلاش ارادی</b></p></div>
-      <div class="card edge r" style="--d:5;padding:20px 30px"><span class="num">۴</span><p><b>شبکه RBF برخط</b> برای یادگیری نگاشت ویژه هر بیمار و ادغام بر اساس اطمینان</p></div>
-      <div class="card edge r" style="--d:6;padding:20px 30px"><span class="num">۵</span><p>تنظیم <b>امپدانس کراندار</b> ربات با رعایت شرایط پایداری امپدانس متغیر</p></div>
-      <div class="card edge r" style="--d:7;padding:20px 30px"><span class="num">۶</span><p><b>تشخیص اسپاسم</b> و واکنش ایمن به آن</p></div>
-      <div class="card edge r" style="--d:8;padding:20px 30px;grid-column:1 / span 2"><span class="num">۷</span><p>تعامل با بیمار از طریق <b>بازی Unity</b> و استفاده از امتیاز بازی در تنظیم میزان کمک</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- =====================================================
      09 — CONTRIBUTIONS
      ===================================================== -->
 <section class="slide c" data-sec="۱ · مقدمه" data-notes="۱ دقیقه. روی نکته اول تأکید کنید: مقادیر واقعی بیمار هرگز وارد کنترل‌کننده نمی‌شوند. سه مورد آخر ستون آخر (مقایسه حالت‌ها، تحلیل پایداری، ربات واقعی) را هم برجسته کنید.">
@@ -838,46 +819,6 @@ body.editing [contenteditable="true"]{outline:2px dashed rgba(184,102,46,.6);out
 </section>
 
 <!-- =====================================================
-     21b — NN TRAINING MODES
-     ===================================================== -->
-<section class="slide c" data-sec="۴ · طراحی" data-notes="۱ دقیقه. حالت اصلی پیشنهادی برخط است. دو حالت دیگر فقط برای مقایسه: برون‌خط با برچسب‌های واقعی شبیه‌سازی (که در عمل در دسترس نیست) و پیش‌آموزش + یادگیری برخط.">
-  <div class="body">
-    <div class="kick r">حالت‌های آموزش شبکه عصبی</div>
-    <h2 class="t r" style="--d:1">یک حالت پیشنهادی، دو حالت برای مقایسه</h2>
-    <div class="g3" style="gap:30px">
-      <div class="card r" style="--d:2;border-top:8px solid var(--copper);padding:26px 30px">
-        <div class="chip cp" style="margin-bottom:12px">حالت اصلی</div>
-        <h3>برخط <span class="ltr" style="font-size:29px;color:var(--muted)">(online)</span></h3>
-        <ul class="pts" style="margin-top:10px">
-          <li style="font-size:30px">شروع با شبکه خالی، بدون آموزش قبلی</li>
-          <li style="font-size:30px">۷ ورودی، حداکثر ۶۰ مرکز</li>
-          <li style="font-size:30px"><b>هیچ برچسب واقعی</b>؛ فقط سیگنال‌های آموزش قابل مشاهده</li>
-        </ul>
-      </div>
-      <div class="card r" style="--d:3;border-top:8px solid var(--ink);padding:26px 30px">
-        <div class="chip" style="margin-bottom:12px;background:rgba(15,29,54,.08);color:var(--ink)">مقایسه</div>
-        <h3>برون‌خط <span class="ltr" style="font-size:29px;color:var(--muted)">(offline)</span></h3>
-        <ul class="pts" style="margin-top:10px">
-          <li style="font-size:30px">۱۶۰ اجرای ۳۰ ثانیه‌ای روی بیماران تصادفی</li>
-          <li style="font-size:30px">همه <b>۷۷ ویژگی</b>، ۳۰۰ مرکز، پهنا با اعتبارسنجی</li>
-          <li style="font-size:30px">آموزش با <b>برچسب واقعی</b>؛ ثابت در طول جلسه</li>
-        </ul>
-      </div>
-      <div class="card r" style="--d:4;border-top:8px solid var(--teal);padding:26px 30px">
-        <div class="chip" style="margin-bottom:12px">مقایسه</div>
-        <h3>پیش‌آموزش + برخط</h3>
-        <ul class="pts tlb" style="margin-top:10px">
-          <li style="font-size:30px">آموزش برون‌خط با همان <b>۷ ورودی</b></li>
-          <li style="font-size:30px">وزن‌های برون‌خط = وزن پیشین <span class="ltr">W<sub>0</sub></span> اصلاح σ و تصویر</li>
-          <li style="font-size:30px">۳۰۰ مرکز اولیه + تا ۶۰ مرکز جدید</li>
-        </ul>
-      </div>
-    </div>
-    <div class="bar rw" style="--d:6;margin-top:34px"><span class="arrow">◀</span>برچسب واقعی سفتی و خستگی در عمل در دسترس نیست؛ نتایج دو حالت مقایسه‌ای <b style="color:#fff">خوش‌بینانه</b> است</div>
-  </div>
-</section>
-
-<!-- =====================================================
      22 — ASSIST-AS-NEEDED + GAME
      ===================================================== -->
 <section class="slide c" data-sec="۴ · طراحی" data-notes="۱:۱۵ دقیقه. شاخص کمک از خطا، سرعت، تلاش و خستگی. امتیاز بازی تا ۲۰٪ کمک را کم یا زیاد می‌کند. کمک بیشتر = سفتی و میرایی بیشتر، اینرسی ظاهری کمتر. بازی هواپیما و ارتباط UDP.">
@@ -936,35 +877,6 @@ body.editing [contenteditable="true"]{outline:2px dashed rgba(184,102,46,.6);out
       </div>
     </div>
     <div class="eq big rs" style="--d:6;margin-top:28px;background:var(--ink);color:#fff;border-left-color:var(--copper2)">M<sub>d</sub> ë + D ė + K e = τ<sub>h</sub>&nbsp;&nbsp;<span style="font-family:var(--font);font-style:normal;font-size:37px;color:rgba(246,242,234,.75)">— ربات برای مچ، جرم-فنر-میراگر مجازی با ضرایب تطبیقی</span></div>
-  </div>
-</section>
-
-<!-- =====================================================
-     23b — STABILITY ANALYSIS (3 LEVELS)
-     ===================================================== -->
-<section class="slide c" data-sec="۴ · طراحی" data-notes="۱:۳۰ دقیقه. سه شرط جداگانه جمله ضربی ناشی از تغییر اینرسی را نمی‌بینند؛ پس لیاپانوف کامل. سپس غیرفعال بودن و انرژی تزریق‌شده. در نهایت حلقه کامل با رویتگر، بیمار و خطای مدل اینرسی: اینرسی مؤثر باید مثبت معین باشد؛ بیش‌برآورد اینرسی خطرناک است.">
-  <div class="body">
-    <div class="kick r">تحلیل پایداری در سه سطح</div>
-    <h2 class="t r" style="--d:1">از دینامیک هدف تا حلقه کامل با رویتگر و خطای مدل</h2>
-    <div class="g3" style="gap:28px">
-      <div class="card r" style="--d:2;border-top:7px solid var(--copper)">
-        <div class="chip cp" style="margin-bottom:10px">۱ · لیاپانوف کامل</div>
-        <div class="eq sm" style="font-size:24px;padding:10px 8px;margin-bottom:10px;box-shadow:none;background:#faf7f1">V = ½M<sub>d</sub>ė² + ½(K + αD)e² + αM<sub>d</sub>eė</div>
-        <div class="eq sm" style="font-size:26px;padding:8px;margin-bottom:12px;box-shadow:none;background:#faf7f1">a<sub>K</sub> &gt; 0,&nbsp; b &gt; 0,&nbsp; a<sub>K</sub> b &gt; c²</div>
-        <p style="font-size:28px">با اینرسی متغیر، جمله ضربی <span class="ltr">c = ½αṀ<sub>d</sub></span> ظاهر می‌شود که آزمون‌های جداگانه آن را نمی‌بینند</p>
-      </div>
-      <div class="card r" style="--d:3;border-top:7px solid var(--teal)">
-        <div class="chip" style="margin-bottom:10px">۲ · غیرفعال بودن</div>
-        <div class="eq sm" style="font-size:24px;padding:10px 8px;margin-bottom:10px;box-shadow:none;background:#faf7f1">Ṡ = ėτ<sub>h</sub> − (D − ½Ṁ<sub>d</sub>)ė² + ½K̇e²</div>
-        <p style="font-size:28px">هر افزایش سفتی <span class="ltr">(K̇ &gt; 0)</span> انرژی تزریق می‌کند؛ مقایسه انرژی تزریق‌شده <span class="ltr">E<sub>inj</sub></span> با انرژی تلف‌شده در میرایی <span class="ltr">E<sub>diss</sub></span></p>
-      </div>
-      <div class="card r" style="--d:4;border-top:7px solid var(--ink)">
-        <div class="chip" style="margin-bottom:10px;background:rgba(15,29,54,.08);color:var(--ink)">۳ · حلقه کامل</div>
-        <div class="eq sm" style="font-size:24px;padding:10px 8px;margin-bottom:10px;box-shadow:none;background:#faf7f1">B<sub>eff</sub> = B − (B̂M<sub>d</sub><sup>−1</sup> − I)(B̂ − B) ≻ 0</div>
-        <div class="eq sm" style="font-size:26px;padding:8px;margin-bottom:12px;box-shadow:none;background:#faf7f1">(s<sub>B</sub> − 1)(s<sub>B</sub> r − 1) &lt; 1,&nbsp; r = B/M<sub>d</sub></div>
-        <p style="font-size:28px">ربات + امپدانس + رویتگر + مچ بیمار؛ ۹ حالت، ضرایب منجمد. بیش‌برآورد اینرسی <span class="ltr">(s<sub>B</sub> &gt; 1)</span> با کاهش زیاد اینرسی ظاهری ناپایدار می‌شود</p>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -1103,38 +1015,6 @@ body.editing [contenteditable="true"]{outline:2px dashed rgba(184,102,46,.6);out
       <tr><td>بیمار عادی</td><td class="n">30</td><td class="n">0.080</td><td class="n">88.8%</td><td class="n">0.643</td></tr>
       <tr><td>خستگی + اسپاسم</td><td class="n">60</td><td class="n">0.062</td><td class="n">57.2%</td><td class="n">0.397</td></tr>
     </table>
-  </div>
-</section>
-
-<!-- =====================================================
-     31 — SUMMARY TABLE + STABILITY CONDITIONS
-     ===================================================== -->
-<section class="slide c" data-sec="۵ · نتایج" data-notes="۱ دقیقه. جدول خلاصه. شرط دوم پایداری در سناریوی اسپاسم در ۰٫۳٪ نمونه‌های مفصل اول نقض شد؛ سازوکار: سفتی فرمانِ پایین‌تر از Kst بدون محدودیت نرخ بالا می‌آید و کاهش سریع میرایی پس از اسپاسم. شرط کافی است نه لازم.">
-  <div class="body">
-    <div class="kick r">خلاصه دو سناریو (حالت برخط)</div>
-    <h2 class="t r" style="--d:1">شرط پایداری فقط در <span class="acc">۰٫۳٪</span> نمونه‌ها و فقط در اسپاسم نقض شد</h2>
-    <div class="g2" style="grid-template-columns:1.28fr .72fr;gap:36px">
-      <table class="tb r" style="--d:2;font-size:28px">
-        <tr><th>شاخص</th><th>بیمار عادی</th><th>خستگی + اسپاسم</th></tr>
-        <tr><td>RMSE ردیابی <span class="ltr" style="font-size:22px">[rad]</span></td><td class="n">0.036 / 0.022 / 0.051</td><td class="n">0.041 / 0.028 / 0.052</td></tr>
-        <tr><td>RMSE رویتگر <span class="ltr" style="font-size:22px">[mN·m]</span></td><td class="n">6.65 / 8.18 / 4.69</td><td class="n">59.3 / 46.8 / 20.0</td></tr>
-        <tr><td>RMSE سفتی، پس از گرم شدن</td><td class="n">0.028 / 0.035 / 0.009</td><td class="n">0.276 / 0.313 / 0.066</td></tr>
-        <tr><td>RMSE خستگی، پس از گرم شدن</td><td class="n">0.059</td><td class="n">0.084</td></tr>
-        <tr><td>RMSE تلاش، پس از گرم شدن</td><td class="n">0.049 / 0.048 / 0.052</td><td class="n">0.030 / 0.045 / 0.035</td></tr>
-        <tr><td>میانگین امتیاز بازی</td><td class="n">0.777</td><td class="n">0.744</td></tr>
-        <tr><td>میانگین کمک</td><td class="n">0.334 / 0.249 / 0.426</td><td class="n">0.465 / 0.419 / 0.517</td></tr>
-        <tr><td>دروازه اطمینان باز</td><td class="n">88.8%</td><td class="n">57.2%</td></tr>
-        <tr><td>اشباع گشتاور</td><td class="n">0%</td><td class="n">0%</td></tr>
-      </table>
-      <div class="col" style="gap:18px">
-        <div class="card r" style="--d:3;padding:18px 24px">
-          <h3 style="font-size:33px">نقض شرایط پایداری <span class="ltr" style="font-size:24px">[%]</span></h3>
-          <div class="eq sm" style="text-align:left;font-size:28px;box-shadow:none;background:#faf7f1;line-height:1.8">(i)&nbsp;&nbsp; 0 / 0 / 0<br>(ii)&nbsp; <span style="color:var(--copper)">0.3 / 0.067</span> / 0<br>(iii)&nbsp; 0 / 0 / 0</div>
-          <p class="xs" style="margin-top:8px">سناریوی خستگی و اسپاسم؛ در بیمار عادی هیچ نقضی رخ نداد</p>
-        </div>
-        <div class="card edge r" style="--d:4;padding:18px 24px"><p style="font-size:28px">سفتی فرمانِ پایین‌تر از <span class="ltr">K<sub>st</sub></span> (در اسپاسم) بدون محدودیت نرخ بالا می‌آید و کاهش سریع میرایی، <span class="ltr">αḊ</span> را منفی می‌کند. شرط (ii) <b>کافی</b> است، نه لازم.</p></div>
-      </div>
-    </div>
   </div>
 </section>
 
